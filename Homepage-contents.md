@@ -33,12 +33,10 @@ CRM, sales, management and how to handle your business properly with the best pr
 
 
 ## Keynoter
-* wfw
-* wfs
-* sfsd
-* adwas
-* asdasdasd
-* asdasdasd
+![Franco Carbognani](https://imgur.com/a/Mhu61)
+![Flavio Percoco](https://imgur.com/a/whS0g)
+![Mikey Ariel](https://imgur.com/a/auo5X)
+![Victor Stinner](https://imgur.com/a/JjUgt)
 
 **See the full schedule**
 
