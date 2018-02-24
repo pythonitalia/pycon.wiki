@@ -34,8 +34,8 @@ CRM, sales, management and how to handle your business properly with the best pr
 
 ## Keynoter
 ![Franco Carbognani](https://imgur.com/7ZsmEth.jpg)
-![Flavio Percoco](https://imgur.com/a/whS0g)
-![Mikey Ariel](https://imgur.com/a/auo5X)
+![Flavio Percoco](https://i.imgur.com/GRHOdsA.jpg)
+![Mikey Ariel](https://i.imgur.com/BsJ5dqZ.png)
 ![Victor Stinner](https://i.imgur.com/3gImgkn.jpg)
 
 **See the full schedule**
